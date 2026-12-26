@@ -53,3 +53,5 @@
 ## Status repo
 
 - GitHub: `github.com/zynthlabsio/u-anhtan7d123-hourly-solana-trading-bb48c7e2-entry-codex` (dibuat parent, commit tercantum di bawah).
+- Commit: `c89bc198b61a682235961f3a74f06ae3b99bc0b4` (main, public, homepage https://make.fun, topic makefun).
+- TIDAK di-submit di run ini (sesuai perintah); bundle/submit menunggu keputusan terpisah setelah hasil final Dec 21/22 (~27 Des).
